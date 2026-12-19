@@ -256,6 +256,52 @@ figure{margin:0}
 .video-terra{border-color:var(--terra)}
 .video-terra .video-leg{color:var(--terra)}
 
+
+/* ===== versão 4: abertura em tela cheia com vídeo ===== */
+.aviso{position:fixed;left:16px;bottom:16px;z-index:60;border-radius:999px;padding:8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.topo{position:fixed;left:0;right:0;top:0;transition:background-color .4s var(--curva),border-color .4s var(--curva)}
+.topo .logo-branco{display:none}
+.topo.sobre-hero{background:transparent;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.topo.sobre-hero .logo-cor{display:none}.topo.sobre-hero .logo-branco{display:block}
+.topo.sobre-hero .nav-links a{color:#fff}
+.topo.sobre-hero .nav-links a[aria-current]{border-color:#fff}
+.topo.sobre-hero .nav-cta{background:#fff;color:var(--roxo)}
+.topo.sobre-hero .nav-toggle{background:#fff}.topo.sobre-hero .nav-toggle span{background:var(--roxo)}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:flex-end;background:var(--roxo-escuro);overflow:hidden}
+.bg-video{position:absolute;inset:0;overflow:hidden}
+.bg-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bg-video iframe{position:absolute;left:50%;top:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);transform:translate(-50%,-50%) scale(1.15);border:0;pointer-events:none;opacity:0;transition:opacity 1.2s var(--curva)}
+.frase-sec .bg-video iframe{width:max(100%,142vh);height:max(100%,56.25vw)}
+.bg-video.rodando iframe{opacity:1}
+.hero-sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,21,48,.45) 0%,rgba(30,21,48,0) 30%,rgba(30,21,48,.15) 55%,rgba(67,40,90,.92) 100%)}
+.hero-conteudo{position:relative;z-index:1;width:100%;padding-top:160px;padding-bottom:96px}
+.hero h1{font-size:clamp(48px,8vw,112px);line-height:.95;max-width:1100px;color:#fff;text-shadow:0 4px 32px rgba(0,0,0,.25)}
+.hero-base{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:40px}
+.hero-sub{margin:0;max-width:440px;font-size:20px;line-height:28px;color:#fff}
+.hero .acoes{margin-top:0}
+.rolar{position:absolute;left:50%;bottom:24px;z-index:1;width:28px;height:44px;margin-left:-14px;border:2px solid rgba(255,255,255,.7);border-radius:999px}
+.rolar span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:rolar 1.8s var(--curva) infinite}
+@keyframes rolar{from{transform:translateY(0);opacity:1}to{transform:translateY(14px);opacity:0}}
+
+/* frase sobre vídeo */
+.frase-sec{position:relative;min-height:80vh;display:flex;align-items:center;padding:96px 0;background:var(--roxo-escuro);overflow:hidden}
+.frase-sombra{position:absolute;inset:0;background:rgba(43,26,64,.55)}
+.frase-sec .container{position:relative;z-index:1;width:100%}
+.frase-sec .reveal{color:#fff;font-size:clamp(40px,6.5vw,96px);line-height:1;max-width:1100px}
+.reveal .w{opacity:.3}
+
+/* programas de ponta a ponta */
+.programas{padding:120px 0 0}
+.programas .tiles{width:100vw;margin-left:calc(50% - 50vw);gap:4px}
+.tile{border-radius:0;aspect-ratio:auto;height:72vh;min-height:420px}
+.tile-txt{left:32px;right:32px;bottom:40px}
+.tile-nome{font-size:36px;line-height:40px}
+.tile-desc{font-size:16px;line-height:24px}
+.campo{padding-top:0}
+.mosaico{padding:4px;gap:4px}
+.mosaico img{border-radius:0!important}
+
 @media (max-width:1024px){
   .logos{grid-template-columns:repeat(4,1fr)}
   .hero-grid,.painel,.inst-grid,.arte-grid,.faq-grid{grid-template-columns:1fr;gap:48px}
@@ -263,6 +309,8 @@ figure{margin:0}
   .cards{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:860px){
+  .tile{height:56vh;min-height:320px}
+  .hero-base{flex-direction:column;align-items:flex-start}
   .tiles{grid-template-columns:repeat(2,1fr)}
   .player-grid{grid-template-columns:1fr}
   .mosaico{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,180px)}
@@ -278,6 +326,12 @@ figure{margin:0}
   .rodape-logo{grid-column:1/-1}
 }
 @media (max-width:560px){
+  .hero h1{font-size:52px;line-height:52px}
+  .hero-conteudo{padding-bottom:88px}
+  .hero-sub{font-size:18px;line-height:28px}
+  .tile{height:48vh;min-height:280px}
+  .tile-nome{font-size:28px;line-height:36px}
+  .aviso{left:8px;right:auto;bottom:8px;font-size:11px}
   .reveal{font-size:36px;line-height:40px}
   .tile-nome{font-size:24px;line-height:32px}
   .play{width:64px;height:64px;margin:-32px 0 0 -32px}.play::after{left:26px;top:20px;border-width:12px 0 12px 20px}

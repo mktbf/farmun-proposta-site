@@ -23,6 +23,45 @@
   links.forEach(a => a.addEventListener('click', () => abrir(false)));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) abrir(false); });
 
+
+  // cabeçalho transparente sobre o vídeo da abertura
+  const topo = document.querySelector('.topo');
+  const hero = document.querySelector('.hero');
+  const ajustaTopo = () => topo.classList.toggle('sobre-hero', scrollY < hero.offsetHeight - 80);
+  addEventListener('scroll', ajustaTopo, { passive: true });
+  ajustaTopo();
+
+  // vídeos de fundo: trecho do YouTube em loop, sem som, só quando aparece na tela
+  const fundos = [...document.querySelectorAll('.bg-video[data-yt]')];
+  if (!reduz && fundos.length) {
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(tag);
+    window.onYouTubeIframeAPIReady = () => {
+      fundos.forEach(box => {
+        const ini = +box.dataset.start || 0, fim = +box.dataset.end || 0;
+        const alvo = document.createElement('div');
+        box.appendChild(alvo);
+        const p = new YT.Player(alvo, {
+          videoId: box.dataset.yt,
+          host: 'https://www.youtube-nocookie.com',
+          playerVars: { autoplay: 1, mute: 1, controls: 0, start: ini, end: fim, playsinline: 1, rel: 0, modestbranding: 1, disablekb: 1, fs: 0, iv_load_policy: 3 },
+          events: {
+            onReady: e => { e.target.mute(); e.target.playVideo(); },
+            onStateChange: e => {
+              if (e.data === YT.PlayerState.PLAYING) setTimeout(() => box.classList.add('rodando'), 400);
+              if (e.data === YT.PlayerState.ENDED) { e.target.seekTo(ini, true); e.target.playVideo(); }
+            }
+          }
+        });
+        new IntersectionObserver(es => es.forEach(en => {
+          if (!p.playVideo) return;
+          en.isIntersecting ? p.playVideo() : p.pauseVideo();
+        })).observe(box);
+      });
+    };
+  }
+
   // abas dos programas
   const abas = [...document.querySelectorAll('[role="tab"]')];
   function ativa(aba, foco) {
