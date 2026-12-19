@@ -302,6 +302,17 @@ figure{margin:0}
 .mosaico{padding:4px;gap:4px}
 .mosaico img{border-radius:0!important}
 
+
+/* ===== faça parte, sem cara de venda ===== */
+.faca{padding:120px 0}
+.faca .titulo{margin-bottom:48px}
+.faca-lista li{display:grid;grid-template-columns:1fr 1.3fr 240px;gap:32px;align-items:center;padding:32px 0;border-top:1px solid var(--linha)}
+.faca-lista li:last-child{border-bottom:1px solid var(--linha)}
+.faca-lista h3{font-size:48px;line-height:48px;color:var(--roxo)}
+.faca-lista p{font-size:18px;line-height:28px;color:var(--texto);max-width:440px}
+.faca-lista .btn{justify-self:end}
+.rodape-fim{line-height:20px}
+
 @media (max-width:1024px){
   .logos{grid-template-columns:repeat(4,1fr)}
   .hero-grid,.painel,.inst-grid,.arte-grid,.faq-grid{grid-template-columns:1fr;gap:48px}
@@ -309,7 +320,16 @@ figure{margin:0}
   .cards{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:860px){
-  .tile{height:56vh;min-height:320px}
+  .faca-lista li{grid-template-columns:1fr;gap:12px;padding:24px 0}
+  .faca-lista h3{font-size:36px;line-height:40px}
+  .faca-lista .btn{justify-self:start;margin-top:8px}
+  .programas .tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding:0 20px;scrollbar-width:none;width:100vw}
+  .programas .tiles::-webkit-scrollbar{display:none}
+  .tile{flex:0 0 78vw;height:62vh;min-height:360px;scroll-snap-align:center;border-radius:24px}
+  .logos{grid-template-columns:repeat(4,1fr);gap:6px}
+  .logos li{height:56px;padding:6px;border-radius:12px}
+  .logos img{max-height:36px}
+  .rolar{display:none}
   .hero-base{flex-direction:column;align-items:flex-start}
   .tiles{grid-template-columns:repeat(2,1fr)}
   .player-grid{grid-template-columns:1fr}
@@ -329,9 +349,8 @@ figure{margin:0}
   .hero h1{font-size:52px;line-height:52px}
   .hero-conteudo{padding-bottom:88px}
   .hero-sub{font-size:18px;line-height:28px}
-  .tile{height:48vh;min-height:280px}
   .tile-nome{font-size:28px;line-height:36px}
-  .aviso{right:8px;bottom:8px;font-size:11px}
+  
   .reveal{font-size:36px;line-height:40px}
   .tile-nome{font-size:24px;line-height:32px}
   .play{width:64px;height:64px;margin:-32px 0 0 -32px}.play::after{left:26px;top:20px;border-width:12px 0 12px 20px}
@@ -347,7 +366,6 @@ figure{margin:0}
   .programas,.frase-sec,.instituto,.historias,.mantenedor,.arteraiz,.faq,.rodape{padding-top:64px;padding-bottom:64px}
   .cards{grid-template-columns:1fr}
   .inst-fotos{grid-template-rows:140px 140px;gap:8px}
-  .logos{grid-template-columns:repeat(2,1fr)}
   .arte-card{padding:32px;border-radius:32px}
   .arte-frase,.arte-card-titulo{font-size:24px;line-height:32px}
   .painel-txt h3{font-size:30px;line-height:36px}
