@@ -258,7 +258,7 @@ figure{margin:0}
 
 
 /* ===== versão 4: abertura em tela cheia com vídeo ===== */
-.aviso{position:fixed;left:16px;bottom:16px;z-index:60;border-radius:999px;padding:8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.aviso{position:fixed;right:16px;bottom:16px;z-index:60;border-radius:999px;padding:8px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .topo{position:fixed;left:0;right:0;top:0;transition:background-color .4s var(--curva),border-color .4s var(--curva)}
 .topo .logo-branco{display:none}
 .topo.sobre-hero{background:transparent;border-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
@@ -271,7 +271,7 @@ figure{margin:0}
 .hero{position:relative;min-height:100vh;min-height:100svh;padding:0;display:flex;align-items:flex-end;background:var(--roxo-escuro);overflow:hidden}
 .bg-video{position:absolute;inset:0;overflow:hidden}
 .bg-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.bg-video iframe{position:absolute;left:50%;top:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);transform:translate(-50%,-50%) scale(1.15);border:0;pointer-events:none;opacity:0;transition:opacity 1.2s var(--curva)}
+.bg-video iframe{position:absolute;left:50%;top:50%;width:max(100%,177.78vh);height:max(100%,56.25vw);transform:translate(-50%,-40%) scale(1.38);border:0;pointer-events:none;opacity:0;transition:opacity 1.2s var(--curva)}
 .frase-sec .bg-video iframe{width:max(100%,142vh);height:max(100%,56.25vw)}
 .bg-video.rodando iframe{opacity:1}
 .hero-sombra{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,21,48,.45) 0%,rgba(30,21,48,0) 30%,rgba(30,21,48,.15) 55%,rgba(67,40,90,.92) 100%)}
@@ -331,7 +331,7 @@ figure{margin:0}
   .hero-sub{font-size:18px;line-height:28px}
   .tile{height:48vh;min-height:280px}
   .tile-nome{font-size:28px;line-height:36px}
-  .aviso{left:8px;right:auto;bottom:8px;font-size:11px}
+  .aviso{right:8px;bottom:8px;font-size:11px}
   .reveal{font-size:36px;line-height:40px}
   .tile-nome{font-size:24px;line-height:32px}
   .play{width:64px;height:64px;margin:-32px 0 0 -32px}.play::after{left:26px;top:20px;border-width:12px 0 12px 20px}
