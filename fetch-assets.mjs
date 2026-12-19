@@ -17,6 +17,17 @@ const photos = {
   'farmun-fundadoras': '/storage/about/large/15965774685f29d6bcbdfc7.png',
 };
 
+// recortes que tiram as bordas onduladas/transparentes das fotos do site antigo
+const crops = {
+  'farmday-aerea': { left: 6, top: 32, width: 562, height: 422 },
+  'farmday-colheitadeira': { left: 6, top: 98, width: 578, height: 402 },
+  'farmday-equipe': { left: 6, top: 4, width: 938, height: 452 },
+  'farmday-fardo': { left: 6, top: 92, width: 710, height: 374 },
+  'farmday-moldura': { left: 6, top: 54, width: 938, height: 412 },
+  'farmday-palestra': { left: 4, top: 4, width: 942, height: 406 },
+  'farmun-fundadoras': { left: 196, top: 230, width: 720, height: 652 },
+};
+
 const partners = {
   'agrihub': '15923395675ee92c6f556af', 'agrobravo': '15923396915ee92ceb52281',
   'agroligadas': '15923397035ee92cf7c52e6', 'agrouniao': '15923397385ee92d1aba8a8',
@@ -42,7 +53,7 @@ const jobs = [];
 for (const [name, path] of Object.entries(photos)) {
   jobs.push((async () => {
     const buf = await get(path);
-    if (sharp) await writeFile(`img/${name}.webp`, await sharp(buf).resize({ width: 1400, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer());
+    if (sharp) await writeFile(`img/${name}.webp`, await (crops[name] ? sharp(buf).extract(crops[name]) : sharp(buf)).flatten({ background: '#FFF9EC' }).resize({ width: 1400, withoutEnlargement: true }).webp({ quality: 80 }).toBuffer());
     else await writeFile(`img/${name}.webp`, buf);
   })());
 }

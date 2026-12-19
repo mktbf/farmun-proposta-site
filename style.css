@@ -144,9 +144,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .parceiros{padding:80px 0;border-bottom:1px solid var(--linha)}
 .parceiros h2{color:var(--texto)}
 .logos{display:grid;grid-template-columns:repeat(8,1fr);gap:16px;margin-top:32px}
-.logos li{background:#fff;border:1px solid var(--linha);border-radius:16px;height:80px;display:flex;align-items:center;justify-content:center;padding:12px}
-.logos img{max-height:48px;width:auto;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s var(--curva),opacity .3s var(--curva)}
-.logos li:hover img{filter:none;opacity:1}
+.logos li{background:var(--roxo);border:1px solid var(--roxo);border-radius:16px;height:80px;display:flex;align-items:center;justify-content:center;padding:12px}
+.logos img{max-height:48px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.8;transition:opacity .3s var(--curva)}
+.logos li:hover img{opacity:1}
 
 .faq{padding:96px 0}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:start}
