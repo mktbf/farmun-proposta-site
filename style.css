@@ -147,6 +147,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .logos li{background:var(--roxo);border:1px solid var(--roxo);border-radius:16px;height:80px;display:flex;align-items:center;justify-content:center;padding:12px}
 .logos img{max-height:48px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.8;transition:opacity .3s var(--curva)}
 .logos li:hover img{opacity:1}
+.logos li.logo-claro{background:#fff;border-color:var(--linha)}.logos li.logo-claro img{filter:none;opacity:1}
 
 .faq{padding:96px 0}
 .faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:64px;align-items:start}
