@@ -1,0 +1,61 @@
+(() => {
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // menu mobile
+  const btn = document.querySelector('.nav-toggle');
+  const menu = document.getElementById('menu-mobile');
+  const links = [...menu.querySelectorAll('a')];
+  function abrir(on) {
+    btn.setAttribute('aria-expanded', on);
+    btn.setAttribute('aria-label', on ? 'Fechar menu' : 'Abrir menu');
+    document.body.style.overflow = on ? 'hidden' : '';
+    if (on) {
+      menu.hidden = false;
+      links.forEach((a, i) => (a.style.transitionDelay = Math.min(i * 60, 340) + 'ms'));
+      requestAnimationFrame(() => requestAnimationFrame(() => menu.classList.add('aberto')));
+    } else {
+      menu.classList.remove('aberto');
+      links.forEach(a => (a.style.transitionDelay = '0ms'));
+      setTimeout(() => (menu.hidden = true), reduz ? 0 : 300);
+    }
+  }
+  btn.addEventListener('click', () => abrir(btn.getAttribute('aria-expanded') !== 'true'));
+  links.forEach(a => a.addEventListener('click', () => abrir(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) abrir(false); });
+
+  // frase revelada palavra por palavra
+  const frase = document.querySelector('[data-reveal]');
+  if (frase) {
+    const palavras = frase.textContent.trim().split(/\s+/);
+    frase.innerHTML = palavras.map(p => `<span class="w">${p}</span>`).join(' ');
+    const ws = [...frase.querySelectorAll('.w')];
+    if (reduz) ws.forEach(w => w.classList.add('on'));
+    else {
+      let ticking = false;
+      const atualiza = () => {
+        ticking = false;
+        const linha = innerHeight * 0.62;
+        ws.forEach(w => w.classList.toggle('on', w.getBoundingClientRect().top < linha));
+      };
+      addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(atualiza); } }, { passive: true });
+      atualiza();
+    }
+  }
+
+  // entradas das seções
+  if (!reduz && 'IntersectionObserver' in window) {
+    const alvos = document.querySelectorAll('.sec-topo, .etapa, .farmday-txt, .mosaico, .arte-grid > *, .plano, .faq-lista, .rodape-cta');
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+    alvos.forEach(el => { el.classList.add('sobe'); io.observe(el); });
+  }
+
+  // item atual do menu
+  const navLinks = [...document.querySelectorAll('.nav-links a')];
+  const secoes = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const io2 = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) navLinks.forEach(a => a.getAttribute('href') === '#' + e.target.id ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    secoes.forEach(s => io2.observe(s));
+  }
+})();
