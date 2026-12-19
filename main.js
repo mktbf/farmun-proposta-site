@@ -60,9 +60,34 @@
     }
   }
 
+
+  // vídeos: a capa vira o player do YouTube só no clique
+  function toca(el, id) {
+    el.classList.add('tocando');
+    el.querySelectorAll('iframe').forEach(f => f.remove());
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    f.title = el.getAttribute('aria-label') || 'Vídeo do Farmun';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    el.appendChild(f);
+  }
+  document.querySelectorAll('button.video').forEach(b => b.addEventListener('click', () => { if (!b.classList.contains('tocando')) toca(b, b.dataset.id); }));
+
+  // lista de vídeos troca o player principal
+  const player = document.getElementById('player');
+  const titulo = document.getElementById('player-titulo');
+  document.querySelectorAll('.lista .item').forEach(it => it.addEventListener('click', () => {
+    document.querySelectorAll('.lista .item').forEach(x => x.classList.toggle('ativo', x === it));
+    player.dataset.id = it.dataset.id;
+    player.setAttribute('aria-label', 'Assistir: ' + it.dataset.titulo);
+    titulo.textContent = it.dataset.titulo;
+    toca(player, it.dataset.id);
+  }));
+
   // entradas das seções
   if (!reduz && 'IntersectionObserver' in window) {
-    const alvos = document.querySelectorAll('.sec-topo, .painel-txt, .inst-grid > *, .card, .plano, .arte-grid > *, .faq-lista, .rodape-cta');
+    const alvos = document.querySelectorAll('.sec-topo, .tile, .player-grid, .plano, .arte-grid > *, .campo-rodape, .rodape-cta');
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
     alvos.forEach(el => { el.classList.add('sobe'); io.observe(el); });
   }

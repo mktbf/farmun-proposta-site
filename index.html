@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Instituto Farmun · O campo também é sala de aula</title>
-<meta name="description" content="O Instituto Farmun conecta jovens ao agro com experiências no campo, formação profissional e oportunidades de trabalho. FarmDay, Programa Trilhar, Banco de Talentos e Arte Raiz.">
+<meta name="description" content="O Instituto Farmun conecta jovens ao agro com experiências no campo, formação profissional e oportunidades de trabalho.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Instituto Farmun · O campo também é sala de aula">
 <meta property="og:description" content="Experiências no campo, formação profissional e oportunidades de trabalho para jovens.">
@@ -25,8 +25,8 @@
     <a href="#inicio" class="nav-logo" aria-label="Instituto Farmun, início"><img src="/logo-farmun-roxo.svg" alt="Farmun" width="751" height="346"></a>
     <ul class="nav-links">
       <li><a href="#programas">Programas</a></li>
-      <li><a href="#instituto">O Instituto</a></li>
-      <li><a href="#historias">Histórias</a></li>
+      <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#campo">Em campo</a></li>
       <li><a href="#arteraiz">Arte Raiz</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -38,8 +38,8 @@
 <div class="menu-mobile" id="menu-mobile" hidden>
   <ul>
     <li><a href="#programas">Programas</a></li>
-    <li><a href="#instituto">O Instituto</a></li>
-    <li><a href="#historias">Histórias</a></li>
+    <li><a href="#videos">Vídeos</a></li>
+    <li><a href="#campo">Em campo</a></li>
     <li><a href="#arteraiz">Arte Raiz</a></li>
     <li><a href="#mantenedor">Seja mantenedor</a></li>
     <li><a href="#contato">Contato</a></li>
@@ -48,212 +48,145 @@
 
 <main id="conteudo">
 
-<!-- HERO -->
 <section class="hero" id="inicio">
   <div class="container hero-grid">
     <div class="hero-texto">
-      <p class="hero-tag">Instituto Farmun</p>
       <h1>O campo também<br>é sala de aula.</h1>
-      <p class="hero-sub">Conectamos jovens ao agro com experiências no campo, formação profissional e oportunidades de trabalho.</p>
+      <p class="hero-sub">Experiências no campo, formação e oportunidades de trabalho para jovens.</p>
       <div class="acoes">
-        <a href="#programas" class="btn btn-branco">Conheça os programas</a>
-        <a href="https://www.instagram.com/institutofarmun/" class="link-claro" target="_blank" rel="noopener">Ver o FarmDay no Instagram</a>
+        <a href="#videos" class="btn btn-branco">Assistir ao FarmDay</a>
+        <a href="#mantenedor" class="link-claro">Seja mantenedor</a>
       </div>
     </div>
-    <div class="hero-fotos">
-      <figure class="moldura m-grande"><img src="/fotos/cv-selfie.webp" alt="Estudantes de capacete tirando selfie em frente aos fardos de algodão durante o FarmDay em Campo Verde" width="880" height="540"></figure>
-      <figure class="moldura m-alta"><img src="/fotos/ecobag.webp" alt="Duas estudantes mostrando a ecobag do FarmDay" width="1100" height="1956"></figure>
-      <span class="selo-farmday">FarmDay · Campo Verde, MT</span>
+    <div class="hero-video">
+      <button class="video" data-id="NWCUW9XLwi4" aria-label="Assistir ao vídeo FarmDay FS em Primavera do Leste, MT">
+        <img src="https://i.ytimg.com/vi/NWCUW9XLwi4/maxresdefault.jpg" alt="" width="1280" height="720">
+        <span class="play" aria-hidden="true"></span>
+        <span class="video-leg">FarmDay · Primavera do Leste, MT</span>
+      </button>
     </div>
   </div>
 </section>
 
-<!-- NÚMEROS -->
 <section class="numeros" aria-label="Nosso impacto">
   <div class="container numeros-grid">
     <div><p class="num">+42 mil</p><p class="num-label">pessoas alcançadas</p></div>
     <div><p class="num">86</p><p class="num-label">edições do FarmDay</p></div>
     <div><p class="num">36</p><p class="num-label">artistas no Arte Raiz</p></div>
-    <div><p class="num">2019</p><p class="num-label">ano de fundação</p></div>
+    <div><p class="num">2019</p><p class="num-label">fundado em Cuiabá</p></div>
   </div>
 </section>
 
-<!-- PROGRAMAS -->
 <section class="programas" id="programas">
   <div class="container">
-    <h2 class="titulo centro">Nossos programas</h2>
-    <div class="abas" role="tablist" aria-label="Programas do Farmun">
-      <button role="tab" id="aba-farmday" aria-controls="painel-farmday" aria-selected="true">FarmDay</button>
-      <button role="tab" id="aba-trilhar" aria-controls="painel-trilhar" aria-selected="false" tabindex="-1">Programa Trilhar</button>
-      <button role="tab" id="aba-talentos" aria-controls="painel-talentos" aria-selected="false" tabindex="-1">Banco de Talentos</button>
-      <button role="tab" id="aba-arte" aria-controls="painel-arte" aria-selected="false" tabindex="-1">Arte Raiz</button>
-    </div>
-
-    <div class="painel" role="tabpanel" id="painel-farmday" aria-labelledby="aba-farmday">
-      <figure class="moldura"><img src="/fotos/cv-turma.webp" alt="Turma do FarmDay em Campo Verde reunida em frente aos fardos de algodão" loading="lazy" width="845" height="485"></figure>
-      <div class="painel-txt">
-        <p class="rotulo">Para escolas</p>
-        <h3>Um dia dentro da fazenda</h3>
-        <p>O que acontece com o algodão depois da colheita? No FarmDay, a turma acompanha o trabalho na lavoura e na indústria e conversa com quem faz cada etapa acontecer.</p>
-        <p>Para os mais novos, o FarmDay Kids apresenta os animais e a origem dos alimentos.</p>
-        <a href="#contato" class="btn btn-roxo">Quero levar minha turma</a>
-      </div>
-    </div>
-
-    <div class="painel" role="tabpanel" id="painel-trilhar" aria-labelledby="aba-trilhar" hidden>
-      <figure class="moldura"><img src="/fotos/palestra-turma.webp" alt="Estudantes reunidos em um auditório durante uma formação do Farmun" loading="lazy" width="1600" height="994"></figure>
-      <div class="painel-txt">
-        <p class="rotulo">Para jovens</p>
-        <h3>Antes do trabalho, vem o preparo</h3>
-        <p>Formação comportamental e preparação para o mundo do trabalho, com treinamento em competências socioemocionais.</p>
-        <p>Os jovens com potencial passam a fazer parte do Banco de Talentos.</p>
-        <a href="#contato" class="btn btn-roxo">Quero participar</a>
-      </div>
-    </div>
-
-    <div class="painel" role="tabpanel" id="painel-talentos" aria-labelledby="aba-talentos" hidden>
-      <figure class="moldura"><img src="/fotos/industria-capacete.webp" alt="Estudantes de capacete conhecendo uma indústria do agro" loading="lazy" width="1100" height="1956"></figure>
-      <div class="painel-txt">
-        <p class="rotulo">Para empresas</p>
-        <h3>Jovens preparados, oportunidades reais</h3>
-        <p>Conectamos jovens que passaram pela formação às vagas das empresas, com intermediação ativa junto ao RH.</p>
-        <p>Mantenedores têm acesso prioritário aos talentos.</p>
-        <a href="#mantenedor" class="btn btn-roxo">Sou empresa</a>
-      </div>
-    </div>
-
-    <div class="painel" role="tabpanel" id="painel-arte" aria-labelledby="aba-arte" hidden>
-      <figure class="moldura"><img src="/fotos/cv-pluma.webp" alt="Estudantes observando de perto um fardo de pluma de algodão" loading="lazy" width="880" height="540"></figure>
-      <div class="painel-txt">
-        <p class="rotulo">Para artistas e patrocinadores</p>
-        <h3>O agro pelo olhar da arte</h3>
-        <p>O Arte Raiz convida artistas a mostrar como a vida no campo faz parte da cultura brasileira. Soja, algodão e milho já inspiraram obras do concurso.</p>
-        <a href="#arteraiz" class="btn btn-roxo">Conhecer o Arte Raiz</a>
-      </div>
+    <h2 class="titulo">Da escola ao primeiro emprego</h2>
+    <div class="tiles">
+      <a class="tile" href="#videos">
+        <img src="/fotos/industria-capacete.webp" alt="" loading="lazy">
+        <span class="tile-txt"><span class="tile-nome">FarmDay</span><span class="tile-desc">Um dia dentro da fazenda e da indústria</span></span>
+      </a>
+      <a class="tile" href="#contato">
+        <img src="/fotos/palestra-turma.webp" alt="" loading="lazy">
+        <span class="tile-txt"><span class="tile-nome">Trilhar</span><span class="tile-desc">Preparo para o mundo do trabalho</span></span>
+      </a>
+      <a class="tile" href="#mantenedor">
+        <img src="/fotos/cv-graos.webp" alt="" loading="lazy">
+        <span class="tile-txt"><span class="tile-nome">Banco de Talentos</span><span class="tile-desc">Jovens preparados, vagas reais</span></span>
+      </a>
+      <a class="tile" href="#arteraiz">
+        <img src="/fotos/cv-pluma.webp" alt="" loading="lazy">
+        <span class="tile-txt"><span class="tile-nome">Arte Raiz</span><span class="tile-desc">O agro pelo olhar da arte</span></span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- FRASE -->
+<section class="videos" id="videos">
+  <div class="container">
+    <div class="sec-topo">
+      <h2 class="titulo">FarmDay em vídeo</h2>
+      <a href="https://www.youtube.com/channel/UCu26xyA9Wws64pCnSvL_lNg" class="btn btn-contorno-claro" target="_blank" rel="noopener">Canal no YouTube</a>
+    </div>
+    <div class="player-grid">
+      <div class="player">
+        <button class="video" id="player" data-id="c7xIFH6FXM8" aria-label="Assistir ao vídeo FarmDay em Querência, MT">
+          <img src="https://i.ytimg.com/vi/c7xIFH6FXM8/maxresdefault.jpg" alt="" width="1280" height="720">
+          <span class="play" aria-hidden="true"></span>
+        </button>
+        <p class="player-titulo" id="player-titulo">Querência, MT · Mentes jovens, futuro gigante</p>
+      </div>
+      <ul class="lista">
+        <li><button class="item ativo" data-id="c7xIFH6FXM8" data-titulo="Querência, MT · Mentes jovens, futuro gigante"><img src="https://i.ytimg.com/vi/c7xIFH6FXM8/mqdefault.jpg" alt=""><span><b>Querência, MT</b>Mentes jovens, futuro gigante</span></button></li>
+        <li><button class="item" data-id="36hFEdjeYYQ" data-titulo="Corumbiara, RO · Além das fronteiras"><img src="https://i.ytimg.com/vi/36hFEdjeYYQ/mqdefault.jpg" alt=""><span><b>Corumbiara, RO</b>Além das fronteiras</span></button></li>
+        <li><button class="item" data-id="m9r5-kBDrJE" data-titulo="São José do Rio Claro, MT · Um salto de conexão"><img src="https://i.ytimg.com/vi/m9r5-kBDrJE/mqdefault.jpg" alt=""><span><b>São José do Rio Claro, MT</b>Um salto de conexão</span></button></li>
+        <li><button class="item" data-id="ZUvEDiz0Hfo" data-titulo="Lucas do Rio Verde, MT · FarmDay FS"><img src="https://i.ytimg.com/vi/ZUvEDiz0Hfo/mqdefault.jpg" alt=""><span><b>Lucas do Rio Verde, MT</b>FarmDay FS</span></button></li>
+        <li><button class="item" data-id="SX2Y9yth1Bk" data-titulo="Várzea Grande, MT · FarmDay Kids"><img src="https://i.ytimg.com/vi/SX2Y9yth1Bk/mqdefault.jpg" alt=""><span><b>Várzea Grande, MT</b>FarmDay Kids</span></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="frase-sec" aria-label="Nosso jeito de ensinar">
   <div class="container">
-    <p class="reveal" data-reveal>Quem ensina é quem faz todos os dias. Ver de perto ajuda a escolher com mais clareza.</p>
+    <p class="reveal" data-reveal>Quem ensina é quem faz todos os dias.</p>
   </div>
 </section>
 
-<!-- O INSTITUTO -->
-<section class="instituto" id="instituto">
-  <div class="container inst-grid">
-    <div>
-      <p class="rotulo">O Instituto</p>
-      <h2 class="titulo">Quanto do campo a cidade conhece?</h2>
-      <p class="corpo">Em 2018, um grupo de mulheres do agro foi a universidades e praças para ouvir o que as pessoas sabiam sobre o setor. As conversas deram origem ao Instituto Farmun, organização sem fins lucrativos fundada em Cuiabá no ano seguinte.</p>
-      <p class="corpo">Hoje, reunimos escolas, produtores e empresas para que os estudantes conheçam de perto a origem do que consomem e as profissões que existem por trás de cada produto.</p>
-      <a href="#historias" class="link-forte">Conheça as histórias das turmas</a>
-    </div>
-    <div class="inst-fotos">
-      <img class="if-1" src="/fotos/cv-graos.webp" alt="Estudantes de capacete deitados sobre um monte de grãos, sorrindo" loading="lazy" width="880" height="540">
-      <img class="if-2" src="/fotos/graos-mao.webp" alt="Mão segurando grãos de soja tirados de uma sacola" loading="lazy" width="1100" height="1956">
-      <img class="if-3" src="/fotos/jovem-capacete.webp" alt="Jovem de capacete branco mostrando grãos na palma da mão" loading="lazy" width="720" height="406">
-    </div>
+<section class="campo" id="campo">
+  <div class="mosaico">
+    <img class="mo-a" src="/fotos/cv-selfie.webp" alt="Estudantes de capacete tirando selfie em frente aos fardos de algodão" loading="lazy">
+    <img class="mo-b" src="/fotos/ecobag.webp" alt="Estudantes mostrando a ecobag do FarmDay" loading="lazy">
+    <img class="mo-c" src="/fotos/qr-faixa.webp" alt="Turma com a faixa do FarmDay em frente às máquinas agrícolas" loading="lazy">
+    <img class="mo-d" src="/fotos/bone-farmday.webp" alt="Bonés azuis do FarmDay" loading="lazy">
+    <img class="mo-e" src="/fotos/aviao.webp" alt="Estudante sorrindo ao lado de um avião agrícola" loading="lazy">
+    <img class="mo-f" src="/fotos/cv-turma.webp" alt="Turma do FarmDay reunida em frente aos fardos de algodão" loading="lazy">
+    <img class="mo-g" src="/fotos/graos-mao.webp" alt="Mão segurando grãos de soja" loading="lazy">
+    <img class="mo-h" src="/fotos/intl-algodoeira.webp" alt="Visitantes conhecendo uma algodoeira" loading="lazy">
+  </div>
+  <div class="container campo-rodape">
+    <p>De Mato Grosso para Rondônia, Minas Gerais e o mundo.</p>
+    <a href="https://www.instagram.com/institutofarmun/" class="btn btn-roxo" target="_blank" rel="noopener">Seguir @institutofarmun</a>
   </div>
 </section>
 
-<!-- HISTÓRIAS -->
-<section class="historias" id="historias">
-  <div class="container">
-    <div class="sec-topo">
-      <div>
-        <p class="rotulo rotulo-claro">Histórias</p>
-        <h2 class="titulo">FarmDay pelo Brasil</h2>
-      </div>
-      <a href="https://www.instagram.com/institutofarmun/" class="btn btn-contorno-claro" target="_blank" rel="noopener">@institutofarmun</a>
-    </div>
-    <div class="cards">
-      <a class="card" href="https://www.instagram.com/p/Dg_RrQDIIAp/" target="_blank" rel="noopener">
-        <img src="/fotos/cv-selfie.webp" alt="" loading="lazy" width="880" height="540">
-        <span class="card-local">Campo Verde, MT · com o SENAI</span>
-        <span class="card-titulo">O agro é maior visto de dentro: indústria, tecnologia e gestão em cada etapa</span>
-      </a>
-      <a class="card" href="https://www.instagram.com/p/DRVutTrDB69/" target="_blank" rel="noopener">
-        <img src="/fotos/qr-maquinas.webp" alt="" loading="lazy" width="805" height="250">
-        <span class="card-local">Querência, MT · Fazenda Tanguro, Amaggi</span>
-        <span class="card-titulo">Mais de 1.000 km e um propósito: conectar jovens estudantes com a cultura do agro</span>
-      </a>
-      <a class="card" href="https://www.instagram.com/p/DRmPJMYEd_7/" target="_blank" rel="noopener">
-        <img src="/fotos/ro-soja.webp" alt="" loading="lazy" width="805" height="250">
-        <span class="card-local">Corumbiara, RO · Fazenda Carolinas, Amaggi</span>
-        <span class="card-titulo">O Farmun desembarca em Rondônia, na primeira edição fora de Mato Grosso</span>
-      </a>
-      <a class="card" href="https://www.instagram.com/p/DWPz9nWjJBy/" target="_blank" rel="noopener">
-        <img src="/fotos/intl-campo.webp" alt="" loading="lazy" width="950" height="520">
-        <span class="card-local">FarmDay Internacional</span>
-        <span class="card-titulo">Do frio canadense ao calor de Mato Grosso: conectando o mundo ao agro brasileiro</span>
-      </a>
-      <a class="card card-texto" href="https://www.instagram.com/reel/DhESTfSxN9h/" target="_blank" rel="noopener">
-        <span class="card-local">Uberlândia, MG · com a Fundação Cargill</span>
-        <span class="card-titulo">O FarmDay ultrapassa as fronteiras de Mato Grosso</span>
-        <span class="card-ver">Assistir no Instagram</span>
-      </a>
-      <a class="card" href="https://www.instagram.com/p/DRVutTrDB69/" target="_blank" rel="noopener">
-        <img src="/fotos/qr-caminhada.webp" alt="" loading="lazy" width="805" height="250">
-        <span class="card-local">Querência, MT · Escola Agropecuária Tanguro</span>
-        <span class="card-titulo">Alunos caminham pela fazenda e conhecem cada etapa da produção</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- MANTENEDOR -->
 <section class="mantenedor" id="mantenedor">
   <div class="container">
-    <div class="sec-topo">
-      <div>
-        <p class="rotulo">Seja mantenedor</p>
-        <h2 class="titulo">Sua empresa pode abrir as portas do agro</h2>
-      </div>
-      <p class="corpo topo-txt">O apoio de empresas ajuda o Farmun a levar mais turmas ao campo e a preparar jovens para o trabalho. Seu aporte volta em ESG, reputação e acesso ao Banco de Talentos.</p>
-    </div>
+    <h2 class="titulo centro">Sua empresa pode abrir as portas do agro</h2>
     <div class="planos">
       <article class="plano">
-        <p class="plano-tag">Fortalecimento institucional</p>
         <h3>Pleno</h3>
-        <ul><li>80 matrículas por ano</li><li>Banco de Talentos avançado</li><li>Divulgação institucional</li><li>Relatórios ESG e de impacto</li></ul>
+        <ul><li>80 matrículas por ano</li><li>Banco de Talentos avançado</li><li>Relatórios ESG e de impacto</li></ul>
       </article>
       <article class="plano plano-destaque">
-        <p class="plano-tag">Participação estratégica</p>
         <h3>Master</h3>
-        <ul><li>120 matrículas por ano</li><li>Prioridade em talentos</li><li>Divulgação premium</li><li>Participação estratégica no ecossistema</li></ul>
+        <ul><li>120 matrículas por ano</li><li>Prioridade em talentos</li><li>Divulgação premium</li></ul>
       </article>
       <article class="plano">
-        <p class="plano-tag">Coautoria de impacto</p>
         <h3>Estratégico</h3>
-        <ul><li>200 matrículas por ano</li><li>Acesso estratégico ao Banco de Talentos</li><li>Destaque institucional master</li><li>Prioridade em expansão e projetos estruturantes</li></ul>
+        <ul><li>200 matrículas por ano</li><li>Acesso estratégico aos talentos</li><li>Destaque institucional master</li></ul>
       </article>
     </div>
     <div class="centro"><a href="#contato" class="btn btn-verde">Quero ser mantenedor</a></div>
   </div>
 </section>
 
-<!-- ARTE RAIZ -->
 <section class="arteraiz" id="arteraiz">
   <div class="container arte-grid">
     <div>
-      <p class="arte-tag">Para artistas e patrocinadores</p>
-      <h2 class="titulo">O agro pelo olhar da arte</h2>
+      <p class="arte-tag">Arte Raiz</p>
+      <h2 class="titulo">O agro também é cultura</h2>
       <p class="arte-frase">Um movimento cultural que transforma percepção em conexão, e conexão em pertencimento.</p>
-      <p class="corpo">O Arte Raiz convida artistas a mostrar como a vida no campo faz parte da cultura brasileira. Agora com um concurso nacional de artes visuais e exposição itinerante por Cuiabá, Rondonópolis, Lucas do Rio Verde e Sorriso.</p>
       <ul class="safras" aria-label="Edições"><li>Soja 2023</li><li>Algodão 2024</li><li>Milho 2025</li><li class="safras-atual">Safras</li></ul>
       <a href="#contato" class="btn btn-terra">Quero patrocinar</a>
     </div>
-    <div class="arte-card">
-      <p class="arte-card-titulo">Não é um custo adicional. É a escolha de onde parte do imposto será investido.</p>
-      <p class="arte-card-sub">Projeto aprovado para patrocínio com incentivo fiscal federal. A conta que muda tudo: 100% de volta.</p>
-    </div>
+    <button class="video video-terra" data-id="VdNLc7Ke0Ow" aria-label="Assistir ao vídeo da entrega do Prêmio Arte Raiz">
+      <img src="https://i.ytimg.com/vi/VdNLc7Ke0Ow/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720">
+      <span class="play" aria-hidden="true"></span>
+      <span class="video-leg">Entrega do Prêmio Arte Raiz</span>
+    </button>
   </div>
 </section>
 
-<!-- PARCEIROS -->
 <section class="parceiros" aria-labelledby="parceiros-titulo">
   <div class="container">
     <h2 id="parceiros-titulo" class="parceiros-titulo">Quem já apoiou o Farmun</h2>
@@ -278,38 +211,6 @@
   </div>
 </section>
 
-<!-- INSTAGRAM -->
-<section class="insta" aria-labelledby="insta-titulo">
-  <div class="container">
-    <div class="sec-topo">
-      <h2 id="insta-titulo" class="titulo">O agro não é pop, existe há mais de 12 mil anos.</h2>
-      <a href="https://www.instagram.com/institutofarmun/" class="btn btn-roxo" target="_blank" rel="noopener">Seguir @institutofarmun</a>
-    </div>
-    <div class="insta-grid">
-      <img src="/fotos/intl-algodoeira.webp" alt="Visitantes de capacete ouvindo explicação dentro de uma algodoeira" loading="lazy">
-      <img src="/fotos/bone-farmday.webp" alt="Bonés azuis do FarmDay" loading="lazy">
-      <img src="/fotos/aviao.webp" alt="Estudante sorrindo ao lado de um avião agrícola" loading="lazy">
-      <img src="/fotos/campo-caminhada.webp" alt="Grupo de estudantes de boné laranja caminhando na lavoura" loading="lazy">
-      <img src="/fotos/qr-faixa.webp" alt="Turma do FarmDay com a faixa do evento em frente às máquinas" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="faq" id="perguntas">
-  <div class="container faq-grid">
-    <h2 class="titulo">Perguntas frequentes</h2>
-    <div class="faq-lista">
-      <details><summary>Como minha escola participa do FarmDay?</summary><p>Fale com a nossa equipe pelo e-mail ou WhatsApp no fim desta página. A visita é organizada com uma empresa parceira, que recebe os alunos na fazenda e na indústria.</p></details>
-      <details><summary>O FarmDay acontece fora de Mato Grosso?</summary><p>Sim. Já levamos o FarmDay a Rondônia e a Minas Gerais, além da edição internacional.</p></details>
-      <details><summary>O que o jovem aprende no Programa Trilhar?</summary><p>Competências socioemocionais e preparação para o mundo do trabalho. Os jovens com potencial passam a fazer parte do Banco de Talentos.</p></details>
-      <details><summary>Minha empresa pode contratar jovens do Banco de Talentos?</summary><p>Sim. O Farmun faz a intermediação ativa com o RH das empresas. Mantenedores têm acesso prioritário.</p></details>
-      <details><summary>Como funciona o patrocínio do Arte Raiz?</summary><p>O projeto é aprovado para captação com incentivo fiscal federal. A empresa direciona parte do imposto de renda devido e pode deduzir 100% do valor investido.</p></details>
-      <details><summary>Como o Farmun presta contas?</summary><p>A equipe tem experiência na execução de projetos incentivados e na prestação de contas ao Ministério da Cultura. Mantenedores recebem relatórios ESG e de impacto.</p></details>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer class="rodape" id="contato">
@@ -324,7 +225,7 @@
     <div class="rodape-grid">
       <img src="/logo-farmun-branco.svg" alt="Farmun" class="rodape-logo" width="751" height="346" loading="lazy">
       <div><p class="rodape-tit">Contato</p><p><a href="mailto:contato@institutofarmun.com">contato@institutofarmun.com</a></p><p><a href="tel:+5565999910619">(65) 99991-0619</a></p><p>Cuiabá, Mato Grosso</p></div>
-      <div><p class="rodape-tit">Redes</p><p><a href="https://www.instagram.com/institutofarmun/" target="_blank" rel="noopener">Instagram</a></p><p><a href="https://www.linkedin.com/company/institutofarmun" target="_blank" rel="noopener">LinkedIn</a></p><p><a href="https://www.youtube.com/channel/UCu26xyA9Wws64pCnSvL_lNg" target="_blank" rel="noopener">YouTube</a></p></div>
+      <div><p class="rodape-tit">Redes</p><p><a href="https://www.instagram.com/institutofarmun/" target="_blank" rel="noopener">Instagram</a></p><p><a href="https://www.youtube.com/channel/UCu26xyA9Wws64pCnSvL_lNg" target="_blank" rel="noopener">YouTube</a></p><p><a href="https://www.linkedin.com/company/institutofarmun" target="_blank" rel="noopener">LinkedIn</a></p></div>
     </div>
     <p class="rodape-fim">Instituto Farmun · CNPJ 33.835.859/0001-70</p>
   </div>
