@@ -6,16 +6,7 @@ const BASE = 'https://institutofarmun.com';
 let sharp = null;
 try { sharp = (await import('sharp')).default; } catch { console.log('sharp indisponível, usando arquivos originais'); }
 
-const photos = {
-  'farmday-equipe': '/site/assets/img/galeria/0.png',
-  'farmday-palestra': '/site/assets/img/galeria/1.png',
-  'farmday-algodao': '/site/assets/img/galeria/2.png',
-  'farmday-moldura': '/site/assets/img/galeria/3.png',
-  'farmday-colheitadeira': '/site/assets/img/galeria/4.png',
-  'farmday-fardo': '/site/assets/img/galeria/5.png',
-  'farmday-aerea': '/site/assets/img/galeria/6.png',
-  'farmun-fundadoras': '/storage/about/large/15965774685f29d6bcbdfc7.png',
-};
+const photos = {};
 
 // recortes que tiram as bordas onduladas/transparentes das fotos do site antigo
 const crops = {

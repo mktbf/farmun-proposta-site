@@ -23,11 +23,29 @@
   links.forEach(a => a.addEventListener('click', () => abrir(false)));
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) abrir(false); });
 
+  // abas dos programas
+  const abas = [...document.querySelectorAll('[role="tab"]')];
+  function ativa(aba, foco) {
+    abas.forEach(a => {
+      const on = a === aba;
+      a.setAttribute('aria-selected', on);
+      a.tabIndex = on ? 0 : -1;
+      document.getElementById(a.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (foco) aba.focus();
+  }
+  abas.forEach((a, i) => {
+    a.addEventListener('click', () => ativa(a));
+    a.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') ativa(abas[(i + 1) % abas.length], true);
+      if (e.key === 'ArrowLeft') ativa(abas[(i - 1 + abas.length) % abas.length], true);
+    });
+  });
+
   // frase revelada palavra por palavra
   const frase = document.querySelector('[data-reveal]');
   if (frase) {
-    const palavras = frase.textContent.trim().split(/\s+/);
-    frase.innerHTML = palavras.map(p => `<span class="w">${p}</span>`).join(' ');
+    frase.innerHTML = frase.textContent.trim().split(/\s+/).map(p => `<span class="w">${p}</span>`).join(' ');
     const ws = [...frase.querySelectorAll('.w')];
     if (reduz) ws.forEach(w => w.classList.add('on'));
     else {
@@ -44,7 +62,7 @@
 
   // entradas das seções
   if (!reduz && 'IntersectionObserver' in window) {
-    const alvos = document.querySelectorAll('.sec-topo, .etapa, .farmday-txt, .mosaico, .arte-grid > *, .plano, .faq-lista, .rodape-cta');
+    const alvos = document.querySelectorAll('.sec-topo, .painel-txt, .inst-grid > *, .card, .plano, .arte-grid > *, .faq-lista, .rodape-cta');
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
     alvos.forEach(el => { el.classList.add('sobe'); io.observe(el); });
   }
@@ -54,7 +72,7 @@
   const secoes = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
   if ('IntersectionObserver' in window) {
     const io2 = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) navLinks.forEach(a => a.getAttribute('href') === '#' + e.target.id ? a.setAttribute('aria-current','true') : a.removeAttribute('aria-current'));
+      if (e.isIntersecting) navLinks.forEach(a => a.getAttribute('href') === '#' + e.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
     }), { rootMargin: '-45% 0px -50% 0px' });
     secoes.forEach(s => io2.observe(s));
   }
