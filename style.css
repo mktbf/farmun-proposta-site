@@ -11,7 +11,8 @@
   --curva:cubic-bezier(0.22,1,0.36,1);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
+html{scroll-behavior:smooth;scroll-padding-top:88px;overflow-x:clip}
+body{overflow-x:clip}
 body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--corpo);font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -199,8 +200,8 @@ figure{margin:0}
 .video img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--curva)}
 .video:hover img{transform:scale(1.03)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.play{position:absolute;left:50%;top:50%;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:999px;background:#fff;box-shadow:0 8px 32px rgba(0,0,0,.3);transition:transform .3s var(--curva)}
-.play::after{content:"";position:absolute;left:36px;top:28px;border-style:solid;border-width:16px 0 16px 26px;border-color:transparent transparent transparent var(--roxo)}
+.play{position:absolute;right:24px;bottom:24px;width:72px;height:72px;border-radius:999px;background:#fff;box-shadow:0 8px 32px rgba(0,0,0,.3);transition:transform .3s var(--curva)}
+.play::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent var(--roxo)}
 .video:hover .play{transform:scale(1.08)}
 .video-leg{position:absolute;left:24px;bottom:24px;background:#fff;color:var(--roxo);font-weight:700;font-size:14px;line-height:20px;padding:8px 16px;border-radius:999px}
 .video.tocando .play,.video.tocando .video-leg{display:none}
@@ -353,7 +354,7 @@ figure{margin:0}
   
   .reveal{font-size:36px;line-height:40px}
   .tile-nome{font-size:24px;line-height:32px}
-  .play{width:64px;height:64px;margin:-32px 0 0 -32px}.play::after{left:26px;top:20px;border-width:12px 0 12px 20px}
+  .play{width:56px;height:56px;right:16px;bottom:16px}.play::after{left:22px;top:17px;border-width:11px 0 11px 18px}
   .item{grid-template-columns:112px 1fr}.item img{width:112px}
   .campo-rodape p{font-size:24px;line-height:32px}
   .video-leg{left:16px;bottom:16px;font-size:12px;line-height:16px}
